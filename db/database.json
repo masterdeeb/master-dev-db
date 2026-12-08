@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T09:56:36.292Z",
+  "updatedAt": "2026-12-08T10:50:24.809Z",
   "projects": [
     {
       "id": "3mR9TwqVyE0HAYIVNUl6",
@@ -307,15 +307,9 @@
         "url": "https://thesharksite.netlify.app/",
         "icon": "link",
         "visible": true
-      },
-      {
-        "platform": "New Platform",
-        "url": "https://m",
-        "icon": "link",
-        "visible": true
       }
     ],
     "showSocialLinks": true,
-    "updatedAt": "2026-12-08T09:56:36.259Z"
+    "updatedAt": "2026-12-08T10:50:24.785Z"
   }
 }
