@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-08T07:45:48.868Z",
+  "projects": [
+    {
+      "id": "3mR9TwqVyE0HAYIVNUl6",
+      "nameEn": "Deeb Book AI",
+      "descriptionEn": "Deeb Book AI is an advanced web application designed to assist users and authors in creating and writing books and novels using generative Artificial Intelligence. The app allows users to input their ideas, specify the genre, and define the target audience. The AI then generates a detailed chapter plan and writes the content chapter by chapter in a continuous or divided narrative, with the ability to export the final work to PDF files.\",\"Deeb Book AI is an advanced web application designed to assist users and authors in creating and writing books and novels using generative Artificial Intelligence. The app allows users to input their ideas, specify the genre, and define the target audience. The AI then generates a detailed chapter plan and writes the content chapter by chapter in a continuous or divided narrative, with the ability to export the final work to PDF files",
+      "mainImage": "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/e6ddd11fd68f1bd5.png",
+      "otherImages": [
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/6c6ad49766649da5.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/7e52c2240a141408.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/738ea66d42931f21.png"
+      ],
+      "technologies": [
+        "React (v19)",
+        "TypeScript",
+        "Tailwind CSS (v4)",
+        "Express.js",
+        "Motion",
+        "Lucide React",
+        "html2pdf.js",
+        "Marked"
+      ],
+      "types": [
+        "Web App",
+        "Saas"
+      ],
+      "type": "Web App",
+      "projectLinks": [
+        {
+          "label": "Visit Live Site",
+          "url": "https://deeb-book-ai.netlify.app"
+        }
+      ],
+      "isFeatured": false,
+      "createdAt": "2026-11-20T12:29:26.463Z",
+      "updatedAt": "2026-11-20T12:29:26.463Z",
+      "descriptionAr": "يُعد \"Deeb Book AI\" تطبيقاً متطوراً على الويب، صُمم لمساعدة المستخدمين والمؤلفين في تأليف وكتابة الكتب والروايات بالاستعانة بالذكاء الاصطناعي التوليدي. يتيح التطبيق للمستخدمين إدخال أفكارهم، وتحديد نوع العمل الأدبي، وتعيين الجمهور المستهدف. وبناءً على ذلك، يقوم الذكاء الاصطناعي بإنشاء خطة مفصلة للفصول، ثم كتابة المحتوى فصلاً تلو الآخر -سواء في سياق سردي متصل أو مقسم إلى أجزاء- مع توفير إمكانية تصدير العمل النهائي في صيغة ملفات PDF.",
+      "link": "https://deeb-book-ai.netlify.app"
+    },
+    {
+      "id": "EwUM8aVevp4ChF3RUvjI",
+      "nameEn": "Chérie Café",
+      "descriptionEn": "is a comprehensive web application for an elegant coffee shop, designed to provide a seamless user experience for ordering coffee, beverages, and pastries. The website features an interactive digital menu with a shopping cart system that allows customers to easily place delivery orders.",
+      "mainImage": "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/c4e4be208bbb0624.png",
+      "otherImages": [
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/ebb8b8445d1785b5.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/1961bb7fe0300add.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/78ffef025a677f39.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/b5276eb1e5e4b059.png"
+      ],
+      "technologies": [
+        "React.js (v19)",
+        "TypeScript",
+        "Tailwind CSS",
+        "React Router DOM",
+        "Lucide React",
+        "Node.js",
+        "Express.js",
+        "Telegram Bot API"
+      ],
+      "types": [
+        "Web App",
+        "E-Commerce"
+      ],
+      "type": "Web App",
+      "projectLinks": [
+        {
+          "label": "Visit Live Site",
+          "url": "https://cherie-cafe.netlify.app"
+        }
+      ],
+      "isFeatured": false,
+      "createdAt": "2026-11-20T11:21:23.525Z",
+      "updatedAt": "2026-12-03T09:41:39.787Z",
+      "link": "https://cherie-cafe.netlify.app"
+    },
+    {
+      "id": "MOOjdtQ9u4rSVuxvkkjW",
+      "nameEn": "ProPlay",
+      "descriptionEn": "ProPlay is a professional, cross-platform video player built with modern web technologies. It can be utilized as a responsive web application or as a standalone desktop app powered by Electron.\nThe application features a sleek, modern dark-themed user interface and supports seamless drag-and-drop video uploading. It includes custom video controls, smooth layout animations, and a dedicated section that displays detailed metadata about the loaded video, such as filename, file size, format type, and last modified date.\",\"ProPlay is a professional, cross-platform video player built with modern web technologies. It can be utilized as a responsive web application or as a standalone desktop app powered by Electron.",
+      "mainImage": "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/407aad59f8478337.png",
+      "otherImages": [
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/8416512e15dd003d.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/f6ea4ac1335ae6a9.png"
+      ],
+      "technologies": [
+        "Google Gen AI SDK",
+        "Motion (Framer Motion)",
+        "Lucide React",
+        "Better SQLite3",
+        "Express",
+        "Tailwind CSS v4",
+        "TypeScript",
+        "React 19"
+      ],
+      "types": [
+        "Web App",
+        "Desktop App"
+      ],
+      "type": "Web App",
+      "projectLinks": [
+        {
+          "label": "Visit Live Site",
+          "url": "https://pro-video-player.netlify.app"
+        }
+      ],
+      "isFeatured": false,
+      "createdAt": "2026-11-20T11:14:02.497Z",
+      "updatedAt": "2026-11-20T11:14:02.497Z",
+      "link": "https://pro-video-player.netlify.app"
+    },
+    {
+      "id": "WpQuKrr1q7kgfItvNt0J",
+      "nameEn": "ElectroStore",
+      "descriptionEn": "ElectroStore is a comprehensive, modern e-commerce web application dedicated to selling smart electronics and devices. The project features a sleek, highly responsive user interface that adapts seamlessly to all screen sizes (mobile, tablet, and desktop).",
+      "mainImage": "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/1bc7c946ee95c952.png",
+      "otherImages": [
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/7e2b096c98877536.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/3827f35b28ead4b6.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/f8b30fa7243b1591.png"
+      ],
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "React Router DOM",
+        "Framer Motion",
+        "Lucide React",
+        "React Context API"
+      ],
+      "types": [
+        "E-Commerce"
+      ],
+      "type": "E-Commerce",
+      "projectLinks": [
+        {
+          "label": "Visit Live Site",
+          "url": "https://the-electro-store.netlify.app"
+        }
+      ],
+      "isFeatured": false,
+      "createdAt": "2026-11-20T11:36:26.531Z",
+      "updatedAt": "2026-11-20T11:36:26.531Z",
+      "descriptionAr": "يُعدّ \"ElectroStore\" تطبيق ويب متكاملاً وعصرياً للتجارة الإلكترونية، مخصصاً لبيع الأجهزة والإلكترونيات الذكية. يتميز المشروع بواجهة مستخدم أنيقة وعالية الاستجابة، تتكيف بسلاسة مع جميع أحجام الشاشات (الهواتف المحمولة، والأجهزة اللوحية، وأجهزة الحاسوب المكتبية).",
+      "link": "https://the-electro-store.netlify.app"
+    },
+    {
+      "id": "axx2bKWr0wDjinsasAgg",
+      "nameEn": "SoundForge AI",
+      "descriptionEn": "SoundForge AI (Sonic Studio) is an advanced, AI-powered web application designed to generate studio-quality sound effects, ambient tracks, and foley from simple text descriptions. The platform empowers creators, game developers, and filmmakers by offering features like text-to-audio generation, audio-to-audio style guidance (using reference files), seamless audio looping, and AI-driven prompt enhancement. It also includes a custom-built audio player with real-time waveform visualization and allows users to export their generated sounds in both MP3 and lossless WAV formats",
+      "mainImage": "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/0d5b3bc9e1e4fbb3.png",
+      "otherImages": [
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/2d0f8dee194e4944.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/932f0f7d032e2364.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/5bbbbbc41af5dccd.png"
+      ],
+      "technologies": [
+        "Next.js 15",
+        "TypeScript",
+        "Tailwind CSS",
+        "ElevenLabs API",
+        "shadcn/ui & Radix UI",
+        "Web Audio API",
+        "React Context API",
+        "Lucide React",
+        "Framer Motion"
+      ],
+      "types": [
+        "Web App",
+        "Saas"
+      ],
+      "type": "Web App",
+      "projectLinks": [
+        {
+          "label": "Visit Live Site",
+          "url": "https://soundforge-ai.netlify.app"
+        }
+      ],
+      "isFeatured": false,
+      "createdAt": "2026-11-20T11:31:47.159Z",
+      "updatedAt": "2026-11-20T11:31:47.159Z",
+      "descriptionAr": "SoundForge AI (Sonic Studio) هو تطبيق ويب متطور مدعوم بالذكاء الاصطناعي، مصمم لإنتاج مؤثرات صوتية ومقاطع صوتية محيطة ومؤثرات صوتية بجودة الاستوديوهات الاحترافية، انطلاقًا من أوصاف نصية بسيطة. تُمكّن هذه المنصة المبدعين ومطوري الألعاب وصانعي الأفلام من خلال توفير ميزات مثل تحويل النص إلى صوت، وتوجيه أسلوب تحويل الصوت إلى صوت (باستخدام ملفات مرجعية)، وتكرار الصوت بسلاسة، وتحسين التعليمات الصوتية باستخدام الذكاء الاصطناعي. كما تتضمن مشغل صوت مُصمم خصيصًا مع عرض مرئي لموجات الصوت في الوقت الفعلي، وتتيح للمستخدمين تصدير الأصوات المُنتجة بصيغتي MP3 وWAV بدون فقدان جودة الصوت.",
+      "link": "https://soundforge-ai.netlify.app"
+    },
+    {
+      "id": "kksqEEKTGEpR2auYCUsb",
+      "nameEn": "Sharksite",
+      "descriptionEn": "This project is a modern, bilingual (English & Arabic) portfolio and digital agency website. It features a sleek, responsive design with built-in support for Dark and Light modes.\nThe platform includes a public-facing site to showcase services, past projects, blog posts, and a contact form. Furthermore, it features a fully functional, password-protected Admin Dashboard that allows the site owner to:\nAdd, edit, and delete portfolio projects (including an image cropping tool).\nManage and publish blog posts.",
+      "mainImage": "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/ea62e195dd006d09.png",
+      "otherImages": [
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/aa73d187746fd0c2.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/3f9206127465baff.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/71fa32ad630e5a2f.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/d78d1f9ad25e2c8f.png"
+      ],
+      "technologies": [
+        "Next.js",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Next Themes",
+        "React Easy Crop",
+        "Custom i18n",
+        "Framer Motion"
+      ],
+      "types": [
+        "Web App",
+        "Portfolio"
+      ],
+      "type": "Web App",
+      "projectLinks": [
+        {
+          "label": "Visit Live Site",
+          "url": "https://thesharksite.netlify.app"
+        }
+      ],
+      "isFeatured": false,
+      "createdAt": "2026-11-20T11:27:05.468Z",
+      "updatedAt": "2026-12-03T09:42:11.705Z",
+      "descriptionAr": "يُمثّل هذا المشروع موقعاً إلكترونياً عصرياً ثنائي اللغة (الإنجليزية والعربية)، مُصمماً ليكون بمثابة معرض أعمال (Portfolio) وموقع لوكالة رقمية. يتميز الموقع بتصميم أنيق ومتجاوب مع مختلف الشاشات، مع دعم مدمج للنمطين الداكن والفاتح (Dark & ​​Light modes).\nتتضمن المنصة واجهة عامة لعرض الخدمات، والأعمال السابقة، والمقالات، بالإضافة إلى نموذج للتواصل. كما تحتوي على لوحة تحكم إدارية متكاملة ومحمية بكلمة مرور، تتيح لمالك الموقع القيام بالمهام التالية:\nإضافة وتعديل وحذف مشاريع معرض الأعمال (مع توفير أداة لقص الصور).\nإدارة ونشر المقالات.",
+      "link": "https://thesharksite.netlify.app"
+    },
+    {
+      "id": "kuTSLzbCIe4CVGtZg8Pl",
+      "nameEn": "Deeb Motion Ai",
+      "descriptionEn": "is a full-stack web application that serves as an AI-powered motion graphic video generator. It allows users to transform ideas, text prompts, or even images into professional animated videos in seconds using Artificial Intelligence. The app stands out by generating fully editable React/Remotion code to build the videos, offering features like instant real-time previews, support for multiple aspect ratios (e.g., 16:9 and 9:16), seamless looping, and cloud-based project management",
+      "mainImage": "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/1e48c39801dd2571.png",
+      "otherImages": [
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/330edbdc9f728cf7.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/5975d37df155125b.png",
+        "https://raw.githubusercontent.com/masterdeeb/master-dev-db/main/db/images/4f04c0b6c0eab524.png"
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Firebase",
+        "Google GenAI",
+        "Lucide React",
+        "Remotion",
+        "Motion"
+      ],
+      "types": [
+        "Web App",
+        "Saas"
+      ],
+      "type": "Web App",
+      "projectLinks": [
+        {
+          "label": "Visit Live Site",
+          "url": "https://deeb-motion-ai.netlify.app"
+        }
+      ],
+      "isFeatured": false,
+      "createdAt": "2026-11-20T12:23:56.431Z",
+      "updatedAt": "2026-11-20T12:23:56.431Z",
+      "descriptionAr": "هو تطبيق ويب متكامل يعمل كأداة لإنشاء مقاطع فيديو رسوم متحركة (Motion Graphics) مدعومة بالذكاء الاصطناعي. يتيح التطبيق للمستخدمين تحويل أفكارهم، أو نصوصهم، أو حتى صورهم إلى مقاطع فيديو متحركة احترافية في غضون ثوانٍ. وما يميز هذا التطبيق هو قدرته على توليد كود برمجي (بتقنيتي React وRemotion) قابل للتعديل بالكامل لبناء مقاطع الفيديو، مع توفير ميزات مثل المعاينة الفورية، ودعم نسب أبعاد متعددة (مثل 16:9 و9:16)، وإنشاء مقاطع فيديو ذات حلقات متصلة (Seamless Looping)، بالإضافة إلى إدارة المشاريع عبر السحابة.",
+      "link": "https://deeb-motion-ai.netlify.app"
+    }
+  ],
+  "categories": [
+    "Web App",
+    "Mobile App",
+    "Desktop App",
+    "Design",
+    "Backend",
+    "Unknown",
+    "E-Commerce",
+    "Portfolio",
+    "Saas"
+  ],
+  "siteSettings": {
+    "id": "site_settings",
+    "siteName": "Master.Dev",
+    "faviconUrl": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"%2310b981\"><path d=\"M10 10 L30 10 L50 50 L70 10 L90 10 L90 90 L70 90 L70 40 L50 80 L30 40 L30 90 L10 90 Z\" /></svg>",
+    "iconShape": "rounded",
+    "contactEmail": "themasterdeep@protonmail.com",
+    "contactLocationEn": "Saudi Arabia, Riyadh",
+    "contactLocationAr": "السعودية, الرياض",
+    "showContactEmail": true,
+    "showContactLocation": true,
+    "socialLinks": [
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/masterdeeb",
+        "icon": "github",
+        "visible": true
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/the.master.dev/",
+        "icon": "instagram",
+        "visible": true
+      },
+      {
+        "platform": "facebook",
+        "url": "https://facebook.com/",
+        "icon": "facebook",
+        "visible": true
+      },
+      {
+        "platform": "Sharksite",
+        "url": "https://thesharksite.netlify.app/",
+        "icon": "link",
+        "visible": true
+      }
+    ],
+    "showSocialLinks": true,
+    "updatedAt": "2026-12-03T11:24:50.921Z"
+  }
+}
